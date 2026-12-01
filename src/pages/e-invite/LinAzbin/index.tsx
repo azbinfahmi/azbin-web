@@ -204,7 +204,7 @@ function Footer({ audioRef, opened, showMap, setShowMap }: { audioRef: React.Ref
         </div>
 
         <p className={styles.footerCredit}>
-          e-invite by <a className={styles.footerCreditLink} href="https://azbinfahmi.com" target="_blank" rel="noreferrer">azbinfahmi</a>
+          e-invite by <span className={styles.footerCreditLink}>azbinfahmi</span>
         </p>
       </div>
 
